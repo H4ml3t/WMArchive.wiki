@@ -1,4 +1,4 @@
-### Instruction to setup CERN VM with Hadoop, WMArchive. Author: V. Kuznetsov
+### Instruction to setup CERN VM with Hadoop, WMArchive
 
 Request VM from openstack.cern.ch
 
