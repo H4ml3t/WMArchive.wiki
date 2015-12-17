@@ -45,7 +45,7 @@ Install hadoop
   sudo yum install hadoop-hdfs-namenode.x86_64 hadoop-hdfs-datanode.x86_64
 ```
 
-Configure hadoop
+Configure hadoop [3, 4]
 ```
  sudo cp -r /etc/hadoop/conf.empty /etc/hadoop/conf.my_cluster
  sudo alternatives --install /etc/hadoop/conf hadoop-conf /etc/hadoop/conf.my_cluster 50
@@ -159,3 +159,5 @@ curl -D /dev/stdout -X POST -H "Content-type: application/json" -d "{\"query\":[
 
 1. https://cms-http-group.web.cern.ch/cms-http-group/tutorials/environ/vm-setup.html
 1. https://pip.pypa.io/en/stable/installing/
+1. https://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html#Standalone_Operation
+1. http://www.cloudera.com/content/www/en-us/documentation/cdh/5-0-x/CDH5-Installation-Guide/cdh5ig_hdfs_cluster_deploy.html?scroll=topic_11_2
