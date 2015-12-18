@@ -1,6 +1,6 @@
 ## WMArchive architecture
 
-WMArchive is based on WMCore REST framework [1] and consists of the following components, see Fig 1
+WMArchive is based on [WMCore](https://github.com/dmwm/WMCore) REST framework and consists of the following components, see Fig 1
 * REST web server, see [RestApi](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Service/RestApi.py)
   * the server provides very basic web UI via [FrontPage](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Service/FrontPage.py) class
   * The HTTP requests are handled by [Data](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Service/Data.py) class
@@ -21,5 +21,3 @@ WMArchive supports the following HTTP requests:
   * send complex query to the service, e.g. ```{"query": HIVE_QUERY|MongoDB Query|Custom_Query}```
 * PUT request to update given document (to be implemented)
 * DELETE request to delete given document (to be implemented)
-
-1. https://github.com/dmwm/WMCore
