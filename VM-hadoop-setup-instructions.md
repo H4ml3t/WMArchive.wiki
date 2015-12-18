@@ -23,7 +23,10 @@ export PYTHONPATH=$PYTHONPATH:/data/wma/usr/lib/python2.7/site-packages
 Set-up your environment ```source setup.sh```, this will setup MongoDB, python 2.7, pymongo
 
 Install pip [2] (optional)
-
+'''
+curl https://bootstrap.pypa.io/get-pip.py > get-pip.py
+python get-pip.py
+'''
 Install java on VM
 ```
   sudo yum install java-1.8.0-openjdk-devel.x86_64
