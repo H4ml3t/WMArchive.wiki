@@ -1,0 +1,25 @@
+## WMArchive architecture
+
+WMArchive is based on WMCore REST framework [1] and consists of the following components, see Fig 1
+* REST web server, see [RestApi](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Service/RestApi.py)
+  * the server provides very basic web UI via [FrontPage](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Service/FrontPage.py) class
+  * The HTTP requests are handled by [Data](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Service/Data.py) class
+* [Manager](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Service/Manager.py) component to interact between web interface and Storage layer
+* Storage layers: [BaseIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/BaseIO.py), [FileIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/FileIO.py), [AvroIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/AvroIO.py), [MongoIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/MongoIO.py), [HdfsIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/HdfsIO.py)
+
+![WMArchive architecture](https://github.com/dmwm/WMArchive/blob/master/doc/images/WMArchiveArchitecture.png)
+
+Currently, we choose MongoDB as short-term storage technology (others are available as well, e.g. FileIO, AvroIO or can be easily added). It will serve the purpose of the *buffer* for incoming requests. The data are stored via [MongoIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/MongoIO.py) storage layer. Every document carries *wmaid* (unique WMArchive id) and *stype* (storage type) attributes. The later is used as status attribute to indicate where data is located, e.g. in mongo or hdfs. Later data are moved into long-term storage HDFS via [HdfsIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/HdfsIO.py) storage layer.
+
+We complement WMArchive service by two cronjobs, one to continuously move data from short-term storage to long-term one and another to clean-up short-term storage. When former is succeed it changes the *stype* attribute of the document from one storage value to another, e.g. mongodb->hdfsio. The later is used to regulate short-term storage capacity or bugger capacity. For example the clan-up job will remove only migrated docs which will be expired after 3 months.
+
+WMArchive supports the following HTTP requests:
+* GET request to fetch a given document from the archive, e.g. /wmarchive/data/UID, where UID is unique id of the document
+* POST requests
+  * post the data to the service, e.g. ```{"data":[list_of_docs]}```
+  * fetch multiple documents, e.g. ```{"query":[list_of_ids]}```
+  * send complex query to the service, e.g. ```{"query": HIVE_QUERY|MongoDB Query|Custom_Query}```
+* PUT request to update given document (to be implemented)
+* DELETE request to delete given document (to be implemented)
+
+1. https://github.com/dmwm/WMCore
