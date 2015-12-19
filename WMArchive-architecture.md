@@ -12,10 +12,10 @@ WMArchive is based on [WMCore](https://github.com/dmwm/WMCore) REST framework an
 Currently, we choose MongoDB as short-term storage technology (others are available as well, e.g. FileIO, AvroIO or can be easily added). It will serve the purpose of the *buffer* for incoming requests. The data are stored via [MongoIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/MongoIO.py) storage layer. Every document carries *wmaid* (unique WMArchive id) and *stype* (storage type) attributes. The later is used as status attribute to indicate where data is located, e.g. in mongo or hdfs. Later data are moved into long-term storage HDFS via [HdfsIO](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Storage/HdfsIO.py) storage layer.
 
 The choice of short-term storage engine is defined in [WMArchive configuration](https://github.com/dmwm/WMArchive/wiki/Configuration-example). Each storage is defined via its URI:
-* fileio for FileIO, e.g. fileio:/path/storage
-* avroio for AvroIO, e.g. avroio:/path/storage/schema.avcs
-* mongodb for MongoIO, e.g. mongodb://localhost:27017
-* hdfsio for HdfsIO, e.g. hdfsio:/test/data.avsc
+* *fileio* for FileIO, e.g. ```fileio:/path/storage```
+* *avroio* for AvroIO, e.g. ```avroio:/path/storage/schema.avcs```
+* *mongodb* for MongoIO, e.g. ```mongodb://localhost:27017```
+* *hdfsio* for HdfsIO, e.g. ```hdfsio:/test/data.avsc```
 The avroio and hdfsio must specify schema file in their path. The schema file is used to convert FWRJ JSON documents into Avro format used by particular storage.
 
 We complement WMArchive service by two cronjobs, one to continuously move data from short-term storage to long-term one and another to clean-up short-term storage. When former is succeed it changes the *stype* attribute of the document from one storage value to another, e.g. mongodb->hdfsio. The later is used to regulate short-term storage capacity or bugger capacity. For example the clan-up job will remove only migrated docs which will be expired after 3 months.
