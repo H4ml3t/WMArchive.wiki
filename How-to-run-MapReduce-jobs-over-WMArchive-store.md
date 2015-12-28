@@ -255,3 +255,18 @@ DEBUG:PydoopSubmitter:final args: ['/usr/bin/hadoop', 'it.crs4.pydoop.mapreduce.
 INFO:PydoopSubmitter:Done
 DEBUG:PydoopSubmitter:Removing temporary working directory hdfs://p01001532965510.cern.ch:9000/user/valya/test/pydoop_submit_e08a2183b7f141819d26a92182f996ea
 ```
+
+The actual output from map-reduce job was stored into HDFS into ```/user/valya/test/mrout``` and I was able to access it as following
+```
+bash$ hadoop fs -ls /user/valya/test/mrout
+Found 2 items
+-rw-r--r--   3 valya supergroup          0 2015-12-28 23:29 /user/valya/test/mrout/_SUCCESS
+-rw-r--r--   3 valya supergroup         78 2015-12-28 23:29 /user/valya/test/mrout/part-r-00000
+```
+
+Once job was completed I copied successful output to local file system as
+```
+bash$ hadoop fs -get /user/valya/test/mrout/part-r-0000 .
+bash$ cat part-r-00000
+{'task': <generator object get_value_stream at 0x2899550>, 'jobid': 3268289}
+```
