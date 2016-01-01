@@ -90,6 +90,11 @@ Start HDFS
   sudo service hadoop-hdfs-namenode start
 ```
 
+Start Yarn manager (for MapReduce jobs):
+```
+sudo service hadoop-yarn-nodemanager start
+```
+
 Create some areas on HDFS
 ```
   sudo -u hdfs hadoop fs -mkdir /tmp
