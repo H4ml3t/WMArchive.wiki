@@ -42,10 +42,11 @@ priority=15
 baseurl=https://cern.ch/it-service-hadoop/yum/cloudera-cdh542
 ```
 
-Install hadoop
+Install hadoop and yarn
 ```
   sudo yum install hadoop-hdfs.x86_64 hadoop.x86_64 hive.noarch hadoop-libhdfs.x86_64
   sudo yum install hadoop-hdfs-namenode.x86_64 hadoop-hdfs-datanode.x86_64
+  sudo yum install hadoop-yarn-nodemanager.x86_64
 ```
 
 Configure hadoop [3, 4]
