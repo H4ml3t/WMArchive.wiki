@@ -48,7 +48,14 @@ optional arguments:
 ```
 mrjob --help
 usage: mrjob [-h] [--hdir HDIR] [--odir ODIR] [--schema SCHEMA] [--mrpy MRPY]
-             [--pydoop PYDOOP] [--avro AVRO] [--execute]
+             [--pydoop PYDOOP] [--avro AVRO] [--execute] [--verbose]
+
+Tool to generate and/or execute MapReduce (MR) script. The code is generated
+from MR skeleton provided by WMArchive and user based MR file. The later must
+contain two functions: mapper(ctx) and reducer(ctx) for given context. Their
+simplest implementation can be found here WMArchive/MapReduce/mruser.py
+Based on this code please create your own mapper/reducer functions and use this
+tool to generate final MR script.
 
 optional arguments:
   -h, --help       show this help message and exit
@@ -59,4 +66,5 @@ optional arguments:
   --pydoop PYDOOP  pydoop archive file, e.g. /path/pydoop.tgz
   --avro AVRO      avro archive file, e.g. /path/avro.tgz
   --execute        Execute generate mr job script
+  --verbose        Verbose output
 ```
