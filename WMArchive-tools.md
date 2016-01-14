@@ -35,6 +35,7 @@ optional arguments:
 
 **mongo2avro** performs migration of data from MongoDB to avro files on local file system. These files are written in append mode to accumulate data upon provided threshold.
 
+```
 mongo2avro --help
 usage: mongo2hdfs [-h] [--mongo MURI] [--schema SCHEMA] [--odir ODIR]
                   [--thr THR] [--chunk CHUNK] [--verbose]
@@ -47,6 +48,7 @@ optional arguments:
   --thr THR        Avro file size threshold, default 1468006400B
   --chunk CHUNK    Chunk size for reading Mongo docs, default 1000
   --verbose        Verbose output
+```
 
 **mongocleanup** performs clean-up of data records in MongoDB. It is based on two factors, first, only records with ```hdfsio``` storage type are read and, second, only those which exceeds their lifetime are wiped out from MongoDB.
 ```
