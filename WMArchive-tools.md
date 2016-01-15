@@ -22,6 +22,18 @@ optional arguments:
   --fout FOUT  Output Avro schema file
 ```
 
+**json2avro** converts given JSON file to Avro data-format following provided Avro schema.
+
+```
+json2avro --help
+usage: mongo2hdfs [-h] [--fin FIN] [--schema SCHEMA] [--fout FOUT]
+
+optional arguments:
+  -h, --help       show this help message and exit
+  --fin FIN        Input JSON file
+  --schema SCHEMA  Input Avro schema
+  --fout FOUT      Output Avro file
+```
 **mongo2hdfs** tool migrate data from MongoDB into HDFS based on ```mongodb``` storage record type, i.e. it reads records with ```mongodb``` storage type from MongoDB and dumps them into HDFS. After successful dump it updates MongoDB storage types to ```hdfsio```.
 ```
 mongo2hdfs --help
