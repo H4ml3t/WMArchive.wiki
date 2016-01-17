@@ -57,7 +57,7 @@ optional arguments:
   --mongo MURI     MongoDB URI
   --schema SCHEMA  Avro schema file
   --odir ODIR      Avro output area
-  --thr THR        Avro file size threshold, default 1468006400B
+  --thr THR        Avro file size threshold in MB, default 256MB
   --chunk CHUNK    Chunk size for reading Mongo docs, default 1000
   --verbose        Verbose output
 ```
