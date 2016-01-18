@@ -121,11 +121,13 @@ Install avro
 
 Fetch WMCore framework
 ```
+  cd /data/wma
   git clone git@github.com:dmwm/WMCore.git
 ```
 
 Get WMArchive framework
 ```
+  cd /data/wma
   git clone git@github.com:dmwm/WMArchive.git
 ```
 
