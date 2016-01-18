@@ -168,18 +168,38 @@ Start WMArchive service
   ./run_wma.sh
 ```
 
-Run simple test with fileio storage, post some data and retrieve it back
+Check if web server is running (WMArchive runs on port 8247):
+
 ```
-  curl -D /dev/stdout -X POST -H "Content-type: application/json" -d "{\"data\":{\"name\":1}}" http://localhost:8246/wmarchive/data/
-  curl -D /dev/stdout -H "Content-type: application/json" http://localhost:8246/wmarchive/data/eed35faf3b73d58157aa53d097899e8d
+  curl http://localhost:8247/wmarchive/web/
+```
+
+On vocms013 we should be able to access the service via https request (once frontend is configured):
+```
+  curl -k --key ~/.globus/userkey.pem --cert ~/.globus/usercert.pem https://vocms013.cern.ch/wmarchive/web/
+```
+
+At this point we're ready to insert data into WMArchive. Below two different approaches. One, to use testClient script and give it a json file:
+
+```
+WMArchive/test/python/testClient.py --json=WMArchive/test/data/fwjr_processing.json
+STATUS 200 REASON OK
+data {u'result': [u'{"ids": ["9d8bb0d3ddd54b6bc9158b5beb7eeb14", "cfe2a1feec3f0a5d708e5203a3870874", "1b6377ed38074e06da2a76f6efec7c35", "e436a319f6e9068bd8ceb285c0e3a0a3", "51027c9a760c8ac7617da956aaf74d20", "003f1046bbe24c17354848aef7ae611a", "4dac4a63d4612c7ba670437eb4629a46", "c3d7bf06561f59b6988bcc4c5a9b6697", "db7ac9841321ec550a8a68927f682c4e", "cd9f2c9c009ba465df97fa85872c7222"], "stype": "mongodb"}']} <type 'dict'>
+Posted {u'result': [u'{"ids": ["9d8bb0d3ddd54b6bc9158b5beb7eeb14", "cfe2a1feec3f0a5d708e5203a3870874", "1b6377ed38074e06da2a76f6efec7c35", "e436a319f6e9068bd8ceb285c0e3a0a3", "51027c9a760c8ac7617da956aaf74d20", "003f1046bbe24c17354848aef7ae611a", "4dac4a63d4612c7ba670437eb4629a46", "c3d7bf06561f59b6988bcc4c5a9b6697", "db7ac9841321ec550a8a68927f682c4e", "cd9f2c9c009ba465df97fa85872c7222"], "stype": "mongodb"}']}
+```
+
+Or, we may run simple test with curl client (adjust ids if necessary):
+```
+  curl -D /dev/stdout -X POST -H "Content-type: application/json" -d "{\"data\":{\"name\":1}}" http://localhost:8247/wmarchive/data/
+  curl -D /dev/stdout -H "Content-type: application/json" http://localhost:8247/wmarchive/data/eed35faf3b73d58157aa53d097899e8d
 ```
 
 Here are some commands to use
 ```
 # single document injection
-curl -D /dev/stdout -X POST -H "Content-type: application/json" -d "{\"data\":{\"name\":1}}" http://localhost:8246/wmarchive/data/
+curl -D /dev/stdout -X POST -H "Content-type: application/json" -d "{\"data\":{\"name\":1}}" http://localhost:8247/wmarchive/data/
 # single document retrieval
-curl -D /dev/stdout -H "Content-type: application/json" http://localhost:8246/wmarchive/data/eed35faf3b73d58157aa53d097899e8d
+curl -D /dev/stdout -H "Content-type: application/json" http://localhost:8247/wmarchive/data/eed35faf3b73d58157aa53d097899e8d
 
 # multiple documents injection
 curl -D /dev/stdout -X POST -H "Content-type: application/json" -d "{\"data\":[{\"name\":1}, {\"\name\":2}]}" http://localhost:8246/wmarchive/data/
