@@ -143,11 +143,14 @@ Remove DAS from deploy area, otherwise it will be started
   rm /data/srv/enabled/das
 ```
 
-Adjust wmarch_config.py file to use your favorite storage, e.g.
+Adjust wmarch_config.py file if necessary. For time being we create static area and copy over there necessary web files:
 ```
-  mkdir /data/wma/storage
+  mkdir /data/wma/WMArchive/data
+  cp -r WMArchive/src/css /data/wma/WMArchive/data
+  cp -r WMArchive/src/js /data/wma/WMArchive/data
+  cp -r WMArchive/src/images /data/wma/WMArchive/data
+  cp -r WMArchive/src/templates /data/wma/WMArchive/data
 ```
-and setup ROOTDIR to /data/wma in wmarch_config.py
 
 Check if app_wmarchive_*.conf files exists in ```/data/srv/current/config/frontend/```, if not copy those files over there:
 ```
