@@ -119,6 +119,13 @@ Install avro
   python setup.py install --prefix=/data/wma/usr
 ```
 
+Install bz2file
+```
+  cd /data/wma/soft
+  git clone git@github.com:nvawda/bz2file.git
+  python setup.py install --prefix=/data/wma/usr
+```
+
 Fetch WMCore framework
 ```
   cd /data/wma
