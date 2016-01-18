@@ -2,7 +2,7 @@
 
 Request VM from openstack.cern.ch
 
-Install admin frontend das mongodb packages in a normal way how we install stuff on cmsweb VM [1]
+Install admin frontend das mongodb packages in a normal way how we install stuff on cmsweb VM [1]. Please note we need to use newest architecture, slc6_amd64_gcc493 which contains python 2.7.
 
 I created /data/wma area and copied stuff from my lxplus.cern.ch:~valya/workspace/wma/ area over there
 
