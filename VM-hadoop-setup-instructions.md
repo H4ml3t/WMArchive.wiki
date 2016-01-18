@@ -142,6 +142,13 @@ Adjust wmarch_config.py file to use your favorite storage, e.g.
 ```
 and setup ROOTDIR to /data/wma in wmarch_config.py
 
+Check if app_wmarchive_*.conf files exists in ```/data/srv/current/config/frontend/```, if not copy those files over there:
+```
+  sudo cp app_wmarchive_* /data/srv/current/config/frontend/
+  sudo chown _sw /data/srv/current/config/frontend/app_wmarchive_*
+  sudo chgrp _config /data/srv/current/config/frontend/app_wmarchive_*
+```
+
 Start WMArchive service
 ```
   cd /data/wma
