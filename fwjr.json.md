@@ -1,5 +1,7 @@
- {'fallbackFiles': [],
- 'meta_data': {'agent_ver': '1.0.13.pre8',
+...
+{
+   'fallbackFiles': [],
+   'meta_data': {'agent_ver': '1.0.13.pre8',
                'fwjr_id': '100-0',
                'host': 'vocms008.cern.ch',
                'ts': 1454617125},
@@ -247,3 +249,5 @@
                          'status': 0,
                          'stop': 1454569735}},
  'task': '/sryu_TaskChain_Data_wq_testt_160204_061048_5587/RECOCOSD'}
+}
+...
