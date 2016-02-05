@@ -1,12 +1,12 @@
-...
+```python
 {
-   'fallbackFiles': [],
-   'meta_data': {'agent_ver': '1.0.13.pre8',
-               'fwjr_id': '100-0',
-               'host': 'vocms008.cern.ch',
-               'ts': 1454617125},
-   'skippedFiles': [],
-   'steps': {'cmsRun1': {'analysis': {},
+    'fallbackFiles': [],
+    'meta_data': {'agent_ver': '1.0.13.pre8',
+                  'fwjr_id': '100-0',
+                  'host': 'vocms008.cern.ch',
+                  'ts': 1454617125},
+    'skippedFiles': [],
+    'cmsRun1': {'analysis': {},
                        'cleanup': {},
                        'errors': [],
                        'input': {'source': [{'catalog': '',
@@ -205,7 +205,7 @@
                        'start': 1454567096,
                        'status': 0,
                        'stop': 1454569727},
-           'logArch1': {'analysis': {},
+    'logArch1': {'analysis': {},
                         'cleanup': {},
                         'errors': [],
                         'input': {},
@@ -232,7 +232,7 @@
                         'start': 1454569735,
                         'status': 0,
                         'stop': 1454569736},
-           'stageOut1': {'analysis': {},
+    'stageOut1': {'analysis': {},
                          'cleanup': {},
                          'errors': [],
                          'input': {},
@@ -248,6 +248,6 @@
                          'start': 1454569727,
                          'status': 0,
                          'stop': 1454569735}},
- 'task': '/sryu_TaskChain_Data_wq_testt_160204_061048_5587/RECOCOSD'}
+    'task': '/sryu_TaskChain_Data_wq_testt_160204_061048_5587/RECOCOSD'}
 }
-...
+```
