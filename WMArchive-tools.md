@@ -97,3 +97,25 @@ optional arguments:
   --execute        Execute generate mr job script
   --verbose        Verbose output
 ```
+
+### How to create/read/write avro files from command line using Java
+Although WMArchvie does not rely on Java, here we provide basic instructions how someone can use java to read/write avro files (this is handy once we want to verify that our tools will work with Java). First we need to download avro-tools jar:
+
+```
+http://www.michael-noll.com/blog/2013/03/17/reading-and-writing-avro-files-from-the-command-line/
+curl -O http://apache.arvixe.com/avro/avro-1.7.7/java/avro-tools-1.7.7.jar
+```
+
+Then, we create avro schema using ```json2avsc``` tool:
+
+```
+bin/json2avsc --fin=simple.json --fout=simple.avsc
+```
+
+and, now we can create avro file using java avro-tools and verify that it can be translated back to json correctly:
+
+```
+java -jar avro-tools-1.7.7.jar fromjson --schema-file simple.avsc simple.json > simple.avro
+java -jar avro-tools-1.7.7.jar tojson simple.avro > s.json
+diff simple.json s.json
+```
