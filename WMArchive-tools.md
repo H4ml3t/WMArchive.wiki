@@ -98,6 +98,21 @@ optional arguments:
   --verbose        Verbose output
 ```
 
+**myspark** is a tool to execute python code on Spark platform. End-user is responsible to write his/her own executor (mapper) function.
+
+```
+myspark --help
+usage: PROG [-h] [--hdir HDIR] [--schema SCHEMA] [--mapper MAPPER] [--verbose]
+
+optional arguments:
+  -h, --help       show this help message and exit
+  --hdir HDIR      Input data location on HDFS, e.g. hdfs:///path/data
+  --schema SCHEMA  Input schema, e.g. hdfs:///path/fwjr.avsc
+  --mapper MAPPER  User based mapper python script, should contain extract
+                   function
+  --verbose        verbose output
+```
+
 ### How to create/read/write avro files from command line using Java
 Although WMArchvie does not rely on Java, here we provide basic instructions how someone can use java to read/write avro files (this is handy once we want to verify that our tools will work with Java). First we need to download avro-tools jar:
 
