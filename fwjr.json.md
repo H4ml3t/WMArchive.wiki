@@ -1,11 +1,12 @@
 ```python
-{
+{ 
     'fallbackFiles': [],
     'meta_data': {'agent_ver': '1.0.13.pre8',
                   'fwjr_id': '100-0',
                   'host': 'vocms008.cern.ch',
                   'ts': 1454617125},
     'skippedFiles': [],
+    #removed outside layer{'steps':...}
     'cmsRun1': {'analysis': {},
                 'cleanup': {},
                 'errors': [],
@@ -14,6 +15,7 @@
                            'guid': 'E8099605-8853-E011-A848-0030487A18F2',
                            'input_source_class': 'PoolSource',
                            'input_type': 'primaryFiles',
+                           # should lfn or pfn be a list? 
                            'lfn': '/store/data/Run2011A/Cosmics/RAW/v1/000/160/960/E8099605-8853-E011-A848-0030487A18F2.root',
                            'module_label': 'source',
                            'pfn': 'root://eoscms.cern.ch//eos/cms/store/data/Run2011A/Cosmics/RAW/v1/000/160/960/E8099605-8853-E011-A848-0030487A18F2.root',
@@ -21,16 +23,21 @@
                                      'runNumber': 160960}
                                   ]}],
                 'logs': {},
+                #output.value
+                #OutputLFN was InputPFN 
                 'output': [{'OutputLFN': '/pool/condor/dir_2661042/glide_qqd8kp/execute/dir_5444/job/WMTaskSpace/cmsRun1/RECOoutput.root',
                            'OutputPFN': 'root://eoscms.cern.ch//eos/cms/store/unmerged/CMSSW_7_0_0_pre11/Cosmics/RECO/RECOCOSD_TaskChain_Data_pile_up_test-v1/00000/BAD20422-08CB-E511-9F4C-02163E017804.root',
                            'StageOutCommand': 'rfcp-CERN',
                            'acquisitionEra': 'CMSSW_7_0_0_pre11',
                            'async_dest': None,
                            'branch_hash': '07c27d422c4de3d67436bb7cd9d86745',
+                           #need to fill sample data here
                            'catalog': '',
+                           #removed outside layer{'checksum': ...} 
                            'adler32': '783bec1b',
                            'cksum': '3423999659',
                            'configURL': 'https://cmsweb.cern.ch/couchdb;;reqmgr_config_cache;;5f4811e9ccd63d563cd62572350f0db8',
+                           #removed outside layer {'dataset':...}
                            'applicationName': 'cmsRun',
                            'applicationVersion': 'CMSSW_7_0_0_pre11',
                            'dataTier': 'RECO',
