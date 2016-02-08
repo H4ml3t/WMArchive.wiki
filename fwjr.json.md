@@ -87,7 +87,7 @@
                            'processingVer': 1,
                            'runs': [{'lumis': [164,
                                                165],
-                                     'runNumber': '160960'}],
+                                     'runNumber': 160960}],
                            'size': 6714842,
                            'user_dn': None,
                            'user_vogroup': 'DEFAULT',
