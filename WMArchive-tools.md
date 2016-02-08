@@ -102,14 +102,13 @@ optional arguments:
 
 ```
 myspark --help
-usage: PROG [-h] [--hdir HDIR] [--schema SCHEMA] [--mapper MAPPER] [--verbose]
+usage: PROG [-h] [--hdir HDIR] [--schema SCHEMA] [--script SCRIPT] [--verbose]
 
 optional arguments:
   -h, --help       show this help message and exit
   --hdir HDIR      Input data location on HDFS, e.g. hdfs:///path/data
   --schema SCHEMA  Input schema, e.g. hdfs:///path/fwjr.avsc
-  --mapper MAPPER  User based mapper python script, should contain extract
-                   function
+  --script SCRIPT  python script with custom mapper/reducer functions
   --verbose        verbose output
 ```
 
