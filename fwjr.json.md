@@ -82,6 +82,8 @@
                            'events': 6893,
                            'globalTag': 'GR_R_62_V3::All',
                            'guid': 'AA6BEF21-08CB-E511-9F4C-02163E017804',
+                           #removed 'input':[]
+                           #removed 'inputpfns':[] 
                            'inputPath': '/Cosmics/Run2011A-v1/RAW',
                            'lfn': '/store/unmerged/CMSSW_7_0_0_pre11/Cosmics/DQM/RECOCOSD_TaskChain_Data_pile_up_test-v1/00000/AA6BEF21-08CB-E511-9F4C-02163E017804.root',
                            'location': None,
@@ -95,12 +97,15 @@
                            'runs': [{'lumis': [164,
                                                165],
                                      'runNumber': 160960}],
+                           #what is defination of size here?
                            'size': 6714842,
                            'user_dn': None,
                            'user_vogroup': 'DEFAULT',
                            'user_vorole': 'DEFAULT',
                            'validStatus': 'PRODUCTION'},
+                           #this one should be removed or fill with identical keys and values' data type as above.
                           {'module_label': 'analysis''},
+                           # This should have the same keys and values' types as RECOoutput
                           {'OutputLFN': '/pool/condor/dir_2661042/glide_qqd8kp/execute/dir_5444/job/WMTaskSpace/cmsRun1/ALCARECOStreamDtCalib.root',
                            'OutputPFN': 'root://eoscms.cern.ch//eos/cms/store/unmerged/CMSSW_7_0_0_pre11/Cosmics/ALCARECO/DtCalib-RECOCOSD_TaskChain_Data_pile_up_test-v1/00000/ECCFE421-08CB-E511-9F4C-02163E017804.root'
                            'StageOutCommand': 'rfcp-CERN',
@@ -201,11 +206,14 @@
                 'start': 1454567096,
                 'status': 0,
                 'stop': 1454569727},
+    # need to fill all the values.
     'logArch1': {'analysis': {},
                  'cleanup': {},
                  'errors': [],
                  'input': [],
                  'logs': {},
+                 #removed "outputModule" and "value" layers
+                 #removed "checksums" layer
                  'output': [{'adler32': '6588e920',
                               'cksum': '2315739066',
                               'events': 0,
@@ -223,6 +231,7 @@
                  'start': 1454569735,
                  'status': 0,
                  'stop': 1454569736},
+    #need to fill out all the fields. 
     'stageOut1': {'analysis': {},
                   'cleanup': {},
                   'errors': [],
