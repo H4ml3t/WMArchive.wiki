@@ -24,9 +24,8 @@
                                   ]}],
                 'logs': {},
                 #output.value
-                #OutputLFN was InputPFN 
-                'output': [{'OutputLFN': '/pool/condor/dir_2661042/glide_qqd8kp/execute/dir_5444/job/WMTaskSpace/cmsRun1/RECOoutput.root',
-                           'OutputPFN': 'root://eoscms.cern.ch//eos/cms/store/unmerged/CMSSW_7_0_0_pre11/Cosmics/RECO/RECOCOSD_TaskChain_Data_pile_up_test-v1/00000/BAD20422-08CB-E511-9F4C-02163E017804.root',
+                #remove InputPFN  '/pool/condor/dir_2661042/glide_qqd8kp/execute/dir_5444/job/WMTaskSpace/cmsRun1/RECOoutput.root'
+                'output': [{'OutputPFN': 'root://eoscms.cern.ch//eos/cms/store/unmerged/CMSSW_7_0_0_pre11/Cosmics/RECO/RECOCOSD_TaskChain_Data_pile_up_test-v1/00000/BAD20422-08CB-E511-9F4C-02163E017804.root',
                            'StageOutCommand': 'rfcp-CERN',
                            'acquisitionEra': 'CMSSW_7_0_0_pre11',
                            'async_dest': None,
@@ -38,21 +37,23 @@
                            'cksum': '3423999659',
                            'configURL': 'https://cmsweb.cern.ch/couchdb;;reqmgr_config_cache;;5f4811e9ccd63d563cd62572350f0db8',
                            #removed outside layer {'dataset':...}
+                           # combine primaryDataset, processedDataset, dataTier to outputDataset
                            'applicationName': 'cmsRun',
                            'applicationVersion': 'CMSSW_7_0_0_pre11',
-                           'dataTier': 'RECO',
-                           'primaryDataset': 'Cosmics',
-                           'processedDataset': 'CMSSW_7_0_0_pre11-RECOCOSD_TaskChain_Data_pile_up_test-v1',
+                           'outputDataset': '/Cosmics/CMSSW_7_0_0_pre11-RECOCOSD_TaskChain_Data_pile_up_test-v1/RECO'
                            'events': 6893,
                            'globalTag': 'GR_R_62_V3::All',
                            'guid': 'BAD20422-08CB-E511-9F4C-02163E017804',
-                           'inputPath': '/Cosmics/Run2011A-v1/RAW',
+                            # change inputPath -> inputDataset
+                           'inputDataset': '/Cosmics/Run2011A-v1/RAW',
+                            # change lfn -> output lfn
                            'lfn': '/store/unmerged/CMSSW_7_0_0_pre11/Cosmics/RECO/RECOCOSD_TaskChain_Data_pile_up_test-v1/00000/BAD20422-08CB-E511-9F4C-02163E017804.root',
                            'location': None,
                            'merged': False,
                            'module_label': 'RECOoutput',
                            'ouput_module_class': 'PoolOutputModule',
-                           'pfn': '/pool/condor/dir_2661042/glide_qqd8kp/execute/dir_5444/job/WMTaskSpace/cmsRun1/RECOoutput.root',
+                           # remove pfn - intermediate file
+                           # 'pfn': '/pool/condor/dir_2661042/glide_qqd8kp/execute/dir_5444/job/WMTaskSpace/cmsRun1/RECOoutput.root',
                            'prep_id': 'None',
                            'processingStr': 'RECOCOSD_TaskChain_Data_pile_up_test',
                            'processingVer': 1,
