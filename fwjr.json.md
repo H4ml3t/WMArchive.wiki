@@ -29,6 +29,7 @@
                          'adler32': 'e503b8b9',
                          'applicationName': 'cmsRun',
                          'applicationVersion': 'CMSSW_7_0_0_pre11',
+                         #TODO change to empty string
                          'async_dest': None,
                          'branch_hash': 'c1e135af4ac2eb2b803bb6487be2c80f',
                          'catalog': '',
@@ -40,6 +41,7 @@
                          'inputDataset': '/Cosmics/Run2011A-v1/RAW',
                          'inputLFNs': ['/store/data/Run2011A/Cosmics/RAW/v1/000/160/960/E8099605-8853-E011-A848-0030487A18F2.root'],
                          'inputPFNs': ['root://eoscms.cern.ch//eos/cms/store/data/Run2011A/Cosmics/RAW/v1/000/160/960/E8099605-8853-E011-A848-0030487A18F2.root'],
+                         #TODO change to empty string
                          'location': None,
                          'merged': False,
                          'module_label': 'ALCARECOStreamDtCalib',
@@ -47,12 +49,14 @@
                          'outputDataset': '/Cosmics/CMSSW_7_0_0_pre11-DtCalib-RECOCOSD_TaskChain_Data_pile_up_test-v1/ALCARECO',
                          'outputLFN': '/store/unmerged/CMSSW_7_0_0_pre11/Cosmics/ALCARECO/DtCalib-RECOCOSD_TaskChain_Data_pile_up_test-v1/00000/ECCFE421-08CB-E511-9F4C-02163E017804.root',
                          'outputPFN': 'root://eoscms.cern.ch//eos/cms/store/unmerged/CMSSW_7_0_0_pre11/Cosmics/ALCARECO/DtCalib-RECOCOSD_TaskChain_Data_pile_up_test-v1/00000/ECCFE421-08CB-E511-9F4C-02163E017804.root',
+                         #TODO change to empty string 
                          'prep_id': 'None',
                          'processingStr': 'RECOCOSD_TaskChain_Data_pile_up_test',
                          'processingVer': 1,
                          'runs': [{'lumis': [164, 165],
                                    'runNumber': 160960}],
                          'size': 647376,
+                         #TODO change to empty string 
                          'user_dn': None,
                          'user_vogroup': 'DEFAULT',
                          'user_vorole': 'DEFAULT',
@@ -90,7 +94,7 @@
                          'user_vogroup': 'DEFAULT',
                          'user_vorole': 'DEFAULT',
                          'validStatus': 'PRODUCTION'}]},
- 'fallbackFiles': [],
+ 'fallbackFiles': ["blahblah"],
  'logArch1': {'analysis': {},
               'cleanup': {},
               'errors': [],
@@ -115,7 +119,7 @@
                        "PeakValueVsize": "0"
                    },
                    "cpu": {
-                       "TotalJobCPU": "0.39894",
+                       "TotalJobCPU": "0.39894", #float
                        "AvgEventCPU": "-nan",
                        "MaxEventCPU": "0",
                        "AvgEventTime": "inf",
