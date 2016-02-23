@@ -106,10 +106,25 @@
                           'runs': [],
                           'size': 0}],
               'parameters': {},
-              'performance': {'cpu': {},
-                              'memory': {},
-                              'multicore': {},
-                              'storage': {}},
+              'performance': {"storage": {
+                   },
+                   "multicore": {
+                   },
+                   "memory": {
+                       "PeakValueRss": "0",
+                       "PeakValueVsize": "0"
+                   },
+                   "cpu": {
+                       "TotalJobCPU": "0.39894",
+                       "AvgEventCPU": "-nan",
+                       "MaxEventCPU": "0",
+                       "AvgEventTime": "inf",
+                       "MinEventCPU": "0",
+                       "TotalEventCPU": "0",
+                       "TotalJobTime": "26.4577",
+                       "MinEventTime": "0",
+                       "MaxEventTime": "0"
+                   }},
               'site': 'T2_CH_CERN',
               'start': 1454569735,
               'status': 0,
