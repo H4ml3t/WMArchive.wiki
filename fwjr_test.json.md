@@ -65,7 +65,7 @@
                        "key": "blah"
                        "value": 0,}
                        { "key" : "blah" 
-                       : 0}],
+                       "value": 0}],
                    #TODO change to list of dict
                    "memory": [{
                        "key": "PeakValueRss"
@@ -148,7 +148,7 @@
                        "key": "blah"
                        "value": 0,}
                        { "key" : "blah" 
-                       : 0}],
+                       "value": 0}],
                    #TODO change to list of dict
                    "memory": [{
                        "key": "PeakValueRss"
@@ -231,7 +231,7 @@
                        "key": "blah"
                        "value": 0,}
                        { "key" : "blah" 
-                       : 0}],
+                       "value": 0}],
                    #TODO change to list of dict
                    "memory": [{
                        "key": "PeakValueRss"
