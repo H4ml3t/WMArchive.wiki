@@ -1,7 +1,7 @@
 ```python
 {'cmsRun1': {'analysis': {},
              'cleanup': {},
-             'errors': [[
+             'errors': [
                    {
                        "details": "An exception of category 'ExternalLHEProducer' occurred while\n   [0] Processing run: 1\n   [1] Running path 'lhe_step'\n   [2] Calling beginRun for module ExternalLHEProducer/'externalLHEProducer'\nException Message:\nChild failed with exit code 2.",
                        "type": "Fatal Exception",
@@ -12,7 +12,7 @@
                        "type": "CMSExeption",
                        "exitCode": 8001
                    }
-               ]],
+               ],
              'input': [{'catalog': '',
                         'events': 6893,
                         'guid': 'E8099605-8853-E011-A848-0030487A18F2',
