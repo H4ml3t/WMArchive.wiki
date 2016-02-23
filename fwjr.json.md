@@ -1,7 +1,18 @@
 ```python
 {'cmsRun1': {'analysis': {},
              'cleanup': {},
-             'errors': [],
+             'errors': [[
+                   {
+                       "details": "An exception of category 'ExternalLHEProducer' occurred while\n   [0] Processing run: 1\n   [1] Running path 'lhe_step'\n   [2] Calling beginRun for module ExternalLHEProducer/'externalLHEProducer'\nException Message:\nChild failed with exit code 2.",
+                       "type": "Fatal Exception",
+                       "exitCode": 8001
+                   },
+                   {
+                       "details": "Exit 8001: CMSExeption Exception from cmsRun\n Adding last ten lines of CMSSW stderr:\nWARNING: In non-interactive mode release checks e.g. deprecated releases, production architectures are disabled.\nWARNING: There already exists /storage/local/data1/condor/execute/dir_31970/glide_XWnAba/execute/dir_44997/job/WMTaskSpace/cmsRun1/CMSSW_5_3_19 area for SCRAM_ARCH slc6_amd64_gcc472.\n\n Adding last ten lines of CMSSW stdout:\nWARNING: In non-interactive mode release checks e.g. deprecated releases, production architectures are disabled.\nWARNING: There already exists /storage/local/data1/condor/execute/dir_31970/glide_XWnAba/execute/dir_44997/job/WMTaskSpace/cmsRun1/CMSSW_5_3_19 area for SCRAM_ARCH slc6_amd64_gcc472.\n",
+                       "type": "CMSExeption",
+                       "exitCode": 8001
+                   }
+               ]],
              'input': [{'catalog': '',
                         'events': 6893,
                         'guid': 'E8099605-8853-E011-A848-0030487A18F2',
