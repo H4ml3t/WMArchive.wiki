@@ -7,7 +7,7 @@
 fwjrDocument = {"_id": "%s-%s" % (job["id"], job["retry_count"]),
                 "jobid": job["id"],
                 "retrycount": job["retry_count"],
-                "archivestatus": **"ready"**,
+                "archivestatus": "ready",
                 "fwjr": jsonFWJR,
                 "type": "fwjr"}
 ``` 
