@@ -45,3 +45,7 @@ Based on current [document structure](https://raw.githubusercontent.com/vkuznet/
 * Find documents for given [task name](https://github.com/vkuznet/WMArchive/blob/master/test/data/samples/fwjr_production.py#L114)
 
 Any combination of aforementioned conditions is also possible
+
+### QL keys
+We may need to simplify user life and give them restricted set of keys which will be used by QL. For example
+```lfn``` will refer to ```LFNArray```, ```agent.version``` can be translated into ```meta_data.agent_ver```, etc. I think the translation layer will come later when we'll settle down on schema and QL implementation.
