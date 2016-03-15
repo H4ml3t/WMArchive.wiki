@@ -30,4 +30,4 @@ lmeniche@analytix$ hadoop fs -du -s -h /cms/wmarchive/test/avro/2016/*
 
 2) Considering two months of data (January and February), extracted records are *131760* out of *12M* in total. Time: 150 seconds.
 
-These numbers can change depending on many factors (data locality principle cannot always be respected for instance), therefore consider that each execution sometime can take 10 seconds less or 10 second more.
+These numbers can change depending on many factors (data locality principle cannot always be respected for instance), therefore consider that each execution sometime can take 10 seconds less or 10 second more. Moreover those times are not including the time spent by the Spark application to be accepted by Yarn (depends on how busy is the cluster) and the initialization time (how many executors we are asking).
