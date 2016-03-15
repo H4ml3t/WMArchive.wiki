@@ -30,6 +30,9 @@ fwjrDocument = {"_id": "%s-%s" % (job["id"], job["retry_count"]),
 
    [code link 4](https://github.com/dmwm/WMCore/blob/master/src/python/WMComponent/ArchiveDataReporter/ArchiveDataPoller.py#57)
 
+The actual work to post requests to WMArchive service is done here
+   [code link 5](https://github.com/dmwm/WMCore/blob/master/src/python/WMCore/Services/WMArchiver/WMArchiver.py#L31)
+
 ### Related code
 
 1. converting original FWJR format to WMArchive format.
