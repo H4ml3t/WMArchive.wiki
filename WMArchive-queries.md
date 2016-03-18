@@ -10,6 +10,7 @@ here we define that our conditions ```spec``` is a dictionary where we define ac
 
 The WMArchive will support three attributes which user may provide:
 * ```spec``` defines condition dictionary
+   * each spec must have a *timerange* key-value pair which points to specific timerange user want to look-up the data, e.g. ```"timerange":[20160101, 20160102]```, the values in timerange list should be in YYYYMMDD format
 * ```fields``` defines list of attributes to be retrieved from FWJR and returned back to user
 * ```aggregate``` define list of attributes we need to aggregate
 
