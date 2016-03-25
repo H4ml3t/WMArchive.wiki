@@ -45,12 +45,12 @@ on HDFS. Here are few examples of QL syntax
 ```
 
 ### Example of user queries
-Based on current [document structure](https://raw.githubusercontent.com/vkuznet/WMArchive/master/test/data/samples/fwjr_prod.json) we can foresee the following queries:
+Based on current [schema](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Schemas/FWJRProduction.py) structure we can foresee the following queries:
 
-* Find documents based on provided LFN or its pattern, see [here](https://github.com/vkuznet/WMArchive/blob/master/test/data/samples/fwjr_production.py#L8)
-* Find documents for given [agent meta-data](https://github.com/vkuznet/WMArchive/blob/master/test/data/samples/fwjr_production.py#L4)
-* Find documents for [chain attributes](https://github.com/vkuznet/WMArchive/blob/master/test/data/samples/fwjr_production.py#L21) such as ```input.runs```, ```output. acquisitionEra``` or ```output.applicationVersion```, ```output.inputDataset``` or ```output.outputDataset```
-* Find documents for given [task name](https://github.com/vkuznet/WMArchive/blob/master/test/data/samples/fwjr_production.py#L114)
+* Find documents based on provided LFN or its pattern, see [here](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Schemas/FWJRProduction.py#L10)
+* Find documents for given [agent meta-data](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Schemas/FWJRProduction.py#L4)
+* Find documents for [chain attributes](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Schemas/FWJRProduction.py#L34) such as ```input.runs```, ```output. acquisitionEra``` or ```output.applicationVersion```, ```output.inputDataset``` or ```output.outputDataset```
+* Find documents for given [task name](https://github.com/dmwm/WMArchive/blob/master/src/python/WMArchive/Schemas/FWJRProduction.py#L120)
 
 Any combination of aforementioned conditions is also possible
 
