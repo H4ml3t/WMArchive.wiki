@@ -6,7 +6,7 @@ Based on current [schema](https://github.com/dmwm/WMArchive/blob/master/test/dat
   - total number of success/running/failed jobs
   - list of all acquisitionEra, acquisitionVersion
   - performance metrics for each step
-    - total cpu, ram usage
+    - total cpu, ram usage, avg time
 - Performance metrics for individual sites
   - get list of sites from sitedb and for each site get total number of success/running/failed jobs, total cpu, ram usage
 - Total number of processed runs/lumis
